@@ -2,7 +2,7 @@
     "versionCode":  2,
     "versionName":  "1.0.1",
     "apkUrl":  "https://github.com/TheDolten/android-updates/releases/download/v1.0.1/app.apk",
-    "sha256":  "a7f05e35b5cdc80b6c8d5ecea71aef8c7b86d8c44c24a89712d12f61cfb018d5",
+    "sha256":  "51cc173cb25db5a1cca88389036a662f118a4919104ecdfbb9bc52deeb1e43e0",
     "mandatory":  false,
     "changelog":  "Исправление долгой загрузки"
 }
