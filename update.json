@@ -1,8 +1,8 @@
 {
     "versionCode":  1,
-    "versionName":  "1.0.0",
-    "apkUrl":  "https://github.com/TheDolten/android-updates/releases/download/v1.0.0/app.apk",
-    "sha256":  "5c640c03a06fedb3fced2bfe3be09203cdc45e265a587b51340e285f36286da5",
+    "versionName":  "1.0.1",
+    "apkUrl":  "https://github.com/TheDolten/android-updates/releases/download/v1.0.1/app.apk",
+    "sha256":  "a7f05e35b5cdc80b6c8d5ecea71aef8c7b86d8c44c24a89712d12f61cfb018d5",
     "mandatory":  false,
-    "changelog":  "Виправлено показ графіка на завтра"
+    "changelog":  "Исправление долгой загрузки"
 }
