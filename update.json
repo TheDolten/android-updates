@@ -1,8 +1,8 @@
 {
-    "versionCode":  6,
-    "versionName":  "1.0.5",
-    "apkUrl":  "https://github.com/TheDolten/android-updates/releases/download/v1.0.5/app.apk",
-    "sha256":  "7b3dd3c874629ca229841df4671a28b679aab7615051803677d750a3068928ed",
+    "versionCode":  7,
+    "versionName":  "1.0.6",
+    "apkUrl":  "https://github.com/TheDolten/android-updates/releases/download/v1.0.6/app.apk",
+    "sha256":  "9d8ebb9704f2bea87a4a13dfa502f6224c9292e3206e3e5da391dfec423f0961",
     "mandatory":  false,
-    "changelog":  "Мелкие изменение поиска и графиков"
+    "changelog":  "Мелкие изменения"
 }
