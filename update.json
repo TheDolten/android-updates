@@ -1,8 +1,8 @@
 {
-    "versionCode":  8,
-    "versionName":  "1.0.7",
-    "apkUrl":  "https://github.com/TheDolten/android-updates/releases/download/v1.0.7/app.apk",
-    "sha256":  "4fdaccb52fa19ac17a6cf8b92b69b96cfccbf278ef4462cc83d139efaf8b6dec",
+    "versionCode":  9,
+    "versionName":  "1.0.8",
+    "apkUrl":  "https://github.com/TheDolten/android-updates/releases/download/v1.0.8/app.apk",
+    "sha256":  "c6c59ee76be20af49d4d9c65d11857b791ee31ad8983e4e3e4b60f7d013bafa0",
     "mandatory":  false,
-    "changelog":  "Мелкие изменения"
+    "changelog":  "Добавление списка сохранёных адресов"
 }
